@@ -1,0 +1,21 @@
+@import "tailwindcss";
+/* Custom note colors (Tailwind v4 compatible) */
+.bg-yellow-note {
+  background-color: #FFF6BD;
+}
+
+.bg-pink-note {
+  background-color: #FFE5EC;
+}
+
+.bg-mint-note {
+  background-color: #CAFFBF;
+}
+
+.bg-blue-note {
+  background-color: #BFD7FF;
+}
+
+.bg-purple-note {
+  background-color: #E7C6FF;
+}
